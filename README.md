@@ -102,18 +102,9 @@ The primary objective of UPnxt is to make job searching and application manageme
 
 ## 🔮 Future Enhancements
 
-- AI-powered job recommendations.
-- Resume upload and analysis.
 - Advanced job filtering and sorting.
 - Recruiter and employer dashboards.
 - Real-time application status updates.
 - Email and OTP-based verification.
 - Interview scheduling and management.
-
-## 👩‍💻 Developer
-
-**Developed as a Full Stack Web Development Project.**
-
----
-
-⭐ If you find UPnxt interesting, consider starring the repository!
+## If you find UPnxt interesting, consider starring the repository!
